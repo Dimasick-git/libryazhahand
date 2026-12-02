@@ -33,7 +33,7 @@ jobs:
       - name: Configure git identity
         run: |
           git config user.name "Dimasick-git"
-          git config user.email "dimaorynchukk@gmail.com"
+          git config user.email "Dimasick-git@users.noreply.github.com"
 
       - name: Run upstream sync (3-way merge)
         id: sync
