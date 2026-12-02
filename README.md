@@ -1,3 +1,5 @@
+> **Перенесено в [libryazhahand-deko](https://github.com/Dimasick-git/libryazhahand-deko).**
+
 # Libryazhahand
 
 **Libryazhahand** is a high-performance Tesla overlay library for Nintendo Switch homebrew. It is a source-compatible fork of [libryazhahand](https://github.com/ppkantorski/libryazhahand) with a customized runtime configuration namespace (`/config/ryazhahand/`). Key features include PNG wallpaper support via libpng, an optimized audio pipeline with silent buffer priming to eliminate input lag, and enhanced UI primitives.
